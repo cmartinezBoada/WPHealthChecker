@@ -2,8 +2,6 @@
 
 Full-stack dashboard to monitor a WordPress site and run plugin and core updates safely, built with React, TypeScript, Node.js and a custom WordPress plugin.
 
-<!-- Add a screenshot of the dashboard here (with test data only, no real client info):
-![Dashboard](docs/screenshot.png) -->
 
 ## Features
 
@@ -91,8 +89,10 @@ Real problems met while testing on a local site, and how the tool now handles th
 
 ## Roadmap
 
-- Multiple sites, with encrypted credentials in a database
-- Performance score with Google PageSpeed Insights (production sites)
+- Unit and regression tests (Vitest) and end-to-end tests (Playwright)
+- CI with GitHub Actions: type checking, linting, tests and build on every push
+- Docker setup, with a demo environment (app + WordPress + MySQL) via Docker Compose
+- Deployment and testing on a production site, with continuous deployment
+- Performance score with Google PageSpeed Insights (requires a publicly reachable site)
 - Known vulnerabilities with the Wordfence Intelligence feed
-- Deployment
-
+- Multiple sites, with encrypted credentials in a database (useful for sites spread across different hosts)
