@@ -78,6 +78,18 @@ npm run dev:all
 
 Then open http://localhost:5173.
 
+## Storybook
+
+UI components can be developed and reviewed in isolation with [Storybook](https://storybook.js.org/), without the backend or a WordPress site: stories pass mock data through props.
+
+```bash
+npm run storybook         # dev server on http://localhost:6006
+npm run build-storybook   # static build in storybook-static/
+npx vitest run --project=storybook   # render every story, run its interactions and accessibility checks
+```
+
+Stories live next to their component (`src/components/*.stories.tsx`) and each one gets a generated Docs page.
+
 ## Lessons learned
 
 Real problems met while testing on a local site, and how the tool now handles them:

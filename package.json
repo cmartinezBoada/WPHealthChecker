@@ -11,9 +11,11 @@
     "dev:server": "tsx watch server/index.ts",
     "dev:all": "concurrently -n web,api -c blue,magenta \"npm:dev\" \"npm:dev:server\"",
     "hash-password": "tsx server/hash-password.ts",
-    "build":"tsc -b && vite build",
+    "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.6",
@@ -33,6 +35,16 @@
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.15",
     "typescript": "~6.0.2",
-    "vite": "^8.3.0"
+    "vite": "^8.3.0",
+    "storybook": "^11.0.0",
+    "@storybook/react-vite": "^11.0.0",
+    "@chromatic-com/storybook": "^5.6.1",
+    "@storybook/addon-vitest": "^11.0.0",
+    "@storybook/addon-a11y": "^11.0.0",
+    "@storybook/addon-docs": "^11.0.0",
+    "vitest": "^5.1.2",
+    "@vitest/browser-playwright": "^5.1.2",
+    "@vitest/coverage-v8": "^5.1.2",
+    "playwright": "^1.65.2"
   }
 }
